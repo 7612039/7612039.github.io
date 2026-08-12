@@ -1,0 +1,36 @@
+body{
+    font-family: Tahoma,sans-serif;
+    background-color: #f4f0ec;
+    color: #333;
+    text-align: center;
+    padding: 50px;
+    }
+
+    h1{
+        color: #8b5e3c;
+    }
+    p{
+        font-size: 18px;
+    }
+    .profile-pic{
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 15px;
+    }
+    .insta-btn{
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 25px;
+        background-color: #8b5e3c;
+        color: white;
+        text-decoration: none;
+        border-radius: 25px;
+        font-size: 16px;
+    }
+
+    .insta-btn:hover{
+        background-color: #6E4A2F;
+    }
+    
