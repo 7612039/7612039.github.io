@@ -156,6 +156,17 @@ body {
 }
 .social-btn.insta:hover { color: #E8B75D; }
 .social-btn.tg:hover { color: #7DD8C6; }
+.social-btn.bot{
+background: linear-gradient(135deg,#7DD8C6,#5bc4b0);
+color: #0F1419;
+font-weight: 700;
+border-color: transparent;
+}
+
+.social-btn.bot:hover{
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(125,216,198,0.35);
+}
 
 .scroll-hint {
   margin-top: 50px;
